@@ -1,3 +1,5 @@
+#Fun Out
+
 Hi, we're four students named Emilie, Fabien, Tomas and Michael, and we are trying to make an app to get out for fun closeby your location, with the possibility to gather people who share a common desire.
 
 
