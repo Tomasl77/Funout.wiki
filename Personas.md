@@ -7,4 +7,4 @@
 * Martha Cipriani
 ![Martha](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/persona/persona%20martha.png)
 * Seraphine Duot
-[Seraphine](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/persona/Seraphine_DUOT.PNG)
+![Seraphine](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/persona/Seraphine_DUOT.PNG)
