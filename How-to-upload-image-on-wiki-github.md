@@ -8,11 +8,9 @@ OR
 
 2 → With ressource in repository :
 
-Create new files => xxx/ pour un dossier + README.md
+Create new files => xxx/ pour un dossier + README.md => commit changes
 
-Create news files (images)/ README.md
-
-Add an image : Upload file => drag and drop
+Add an image : Upload file => drag and drop => commit changes
 
 Go to wiki => edit page =>
 
