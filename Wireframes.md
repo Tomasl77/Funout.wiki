@@ -29,8 +29,15 @@ Desk Create Event
 ***
 
 
+### Join Event
+
 ![Desk place detail map](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/wireframes/DESK_Join.png)
 Desk Join Event
+
+
+***
+
+### Review Event
 
 ![Desk place detail map](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/wireframes/DESK_Review.png)
 Desk Review Event
