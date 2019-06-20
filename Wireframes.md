@@ -46,7 +46,7 @@ Desk Review Event
 
 ### Home page
 
-![Mob Home](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/wireframes/Mob_fil.png)
+![Mob Home](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/wireframes/Mob_home.png)
 Mob Home
 
 ***
