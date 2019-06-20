@@ -16,4 +16,4 @@ Add an image : Upload file => drag and drop
 
 Go to wiki => edit page =>
 
-![mypic](https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/mypic.PNG) Mypic
+![mypic]"("https://github.com/Tomasl77/Funout/blob/master/Project-ressources/images/mypic.PNG")" Mypic
